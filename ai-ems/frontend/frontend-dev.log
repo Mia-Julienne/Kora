@@ -1,0 +1,240 @@
+
+> kora-frontend@1.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 8.3s
+ ○ Compiling / ...
+ ✓ Compiled / in 14.1s (905 modules)
+ ✓ Compiled in 1932ms (279 modules)
+ ✓ Compiled in 648ms (265 modules)
+ GET / 307 in 675ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 3.9s (1145 modules)
+ GET /login 200 in 4277ms
+ GET / 307 in 320ms
+ GET /login 200 in 80ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 1391ms (793 modules)
+ GET /api/auth/session 200 in 3833ms
+ GET /api/auth/session 200 in 36ms
+ GET /api/auth/providers 200 in 36ms
+ GET /api/auth/csrf 200 in 25ms
+ POST /api/auth/callback/credentials 200 in 775ms
+ GET /api/auth/session 200 in 36ms
+ GET /api/auth/session 200 in 67ms
+ ○ Compiling /admin ...
+ ✓ Compiled /admin in 3.2s (1246 modules)
+ GET /admin?_rsc=9a7gs 200 in 96ms
+ GET /api/auth/session 200 in 134ms
+ GET /api/auth/csrf 200 in 35ms
+ POST /api/auth/signout 200 in 30ms
+ GET /login 200 in 386ms
+ GET /api/auth/session 200 in 57ms
+ GET /api/auth/session 200 in 29ms
+ GET /api/auth/providers 200 in 38ms
+ GET /api/auth/csrf 200 in 25ms
+ POST /api/auth/callback/credentials 200 in 494ms
+ GET /api/auth/session 200 in 23ms
+ GET /api/auth/session 200 in 28ms
+ ○ Compiling /student ...
+ ✓ Compiled /student in 5.8s (1344 modules)
+ GET /student?_rsc=1ssbb 200 in 269ms
+ GET /api/auth/csrf 200 in 36ms
+ POST /api/auth/signout 200 in 21ms
+ GET /login 200 in 392ms
+ GET /api/auth/session 200 in 52ms
+ GET /api/auth/session 200 in 22ms
+ GET /api/auth/providers 200 in 44ms
+ GET /api/auth/csrf 200 in 42ms
+ POST /api/auth/callback/credentials 200 in 399ms
+ GET /api/auth/session 200 in 28ms
+ GET /api/auth/session 200 in 22ms
+ ○ Compiling /teacher ...
+ ✓ Compiled /teacher in 2.5s (1357 modules)
+ GET /teacher?_rsc=4o9ue 200 in 224ms
+ ○ Compiling /teacher/exams/[id] ...
+ ✓ Compiled /teacher/exams/[id] in 1779ms (1383 modules)
+ ○ Compiling /teacher/exams ...
+ ✓ Compiled /teacher/exams in 1126ms (1391 modules)
+ ○ Compiling /teacher/exams/new ...
+ ✓ Compiled /teacher/exams/new in 1007ms (1399 modules)
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 907ms (910 modules)
+ GET /api/auth/session 200 in 1218ms
+ GET /api/auth/session 200 in 46ms
+ ○ Compiling /teacher/exams ...
+ ✓ Compiled /teacher/exams in 687ms (915 modules)
+ GET /api/auth/session 200 in 63ms
+ GET /api/auth/csrf 200 in 37ms
+ POST /api/auth/signout 200 in 22ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 1067ms (919 modules)
+ GET /api/auth/session 200 in 337ms
+ GET /login 200 in 1541ms
+ GET /login 200 in 75ms
+ GET /api/auth/session 200 in 35ms
+ GET /api/auth/session 200 in 20ms
+ GET /api/auth/providers 200 in 36ms
+ GET /api/auth/csrf 200 in 36ms
+ POST /api/auth/callback/credentials 401 in 449ms
+ GET /api/auth/providers 200 in 32ms
+ GET /api/auth/csrf 200 in 56ms
+ POST /api/auth/callback/credentials 401 in 349ms
+ GET /api/auth/providers 200 in 40ms
+ GET /api/auth/csrf 200 in 20ms
+ POST /api/auth/callback/credentials 401 in 441ms
+ GET /api/auth/providers 200 in 40ms
+ GET /api/auth/csrf 200 in 43ms
+ POST /api/auth/callback/credentials 401 in 442ms
+ GET /api/auth/providers 200 in 37ms
+ GET /api/auth/csrf 200 in 21ms
+ POST /api/auth/callback/credentials 401 in 407ms
+ GET /api/auth/providers 200 in 37ms
+ GET /api/auth/csrf 200 in 25ms
+ POST /api/auth/callback/credentials 200 in 437ms
+ GET /api/auth/session 200 in 25ms
+ GET /api/auth/session 200 in 31ms
+ GET /student?_rsc=1ssbb 200 in 44ms
+ GET /api/auth/session 200 in 95ms
+ ✓ Compiled in 2.7s (1385 modules)
+ ✓ Compiled in 5.2s (1399 modules)
+ GET /student?_rsc=mc175 200 in 406ms
+ ✓ Compiled in 1067ms (490 modules)
+ GET /student?_rsc=mc175 200 in 66ms
+ ⨯ Error: Cannot find module './276.js'
+Require stack:
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\.next\server\webpack-runtime.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\.next\server\app\student\page.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\require.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\load-components.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\build\utils.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\dev\hot-middleware.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\lib\start-server.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at __webpack_require__.f.require (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\.next\server\webpack-runtime.js:198:28)
+    at C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\.next\server\webpack-runtime.js:111:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\.next\server\webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\.next\server\webpack-runtime.js:162:22)
+    at C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\.next\server\app\(auth)\login\page.js:1:15064
+    at Object.<anonymous> (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\.next\server\app\(auth)\login\page.js:1:15113)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16)
+    at requirePage (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\require.js:109:84)
+    at C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\.next\\server\\webpack-runtime.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\.next\\server\\app\\student\\page.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\node_modules\\next\\dist\\server\\require.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\node_modules\\next\\dist\\server\\load-components.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\node_modules\\next\\dist\\build\\utils.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/login'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 4.2s (1625 modules)
+ GET /login 500 in 5551ms
+ GET /student?_rsc=mc175 200 in 2659ms
+ GET /student?_rsc=mc175 200 in 47ms
+ GET /student?_rsc=mc175 200 in 44ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2.1s (1614 modules)
+ GET /_next/static/css/app/layout.css?v=1779620092436 404 in 2339ms
+ GET /student 307 in 268ms
+ GET /login 200 in 90ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 2.5s (954 modules)
+ GET /api/auth/session 200 in 2744ms
+ ⨯ Failed to generate static paths for /api/auth/[...nextauth]:
+Error: Cannot find module './vendor-chunks/next-auth.js'
+Require stack:
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\.next\server\webpack-runtime.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\.next\server\app\api\auth\[...nextauth]\route.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\require.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\load-components.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\build\utils.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\dev\static-paths-worker.js
+- C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\compiled\jest-worker\processChild.js
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1421:15)
+    at C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\require-hook.js:55:36
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)
+    at Module._load (node:internal/modules/cjs/loader:1227:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1504:12)
+    at mod.require (C:\Users\GWANMESIA RITA\Documents\BTech Defense VISHI\Kora\ai-ems\frontend\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:152:16) {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\.next\\server\\webpack-runtime.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\.next\\server\\app\\api\\auth\\[...nextauth]\\route.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\node_modules\\next\\dist\\server\\require.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\node_modules\\next\\dist\\server\\load-components.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\node_modules\\next\\dist\\build\\utils.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\node_modules\\next\\dist\\server\\dev\\static-paths-worker.js',
+    'C:\\Users\\GWANMESIA RITA\\Documents\\BTech Defense VISHI\\Kora\\ai-ems\\frontend\\node_modules\\next\\dist\\compiled\\jest-worker\\processChild.js'
+  ]
+}
+ GET /student 200 in 363ms
+ GET /_next/static/css/app/layout.css?v=1779620139849 404 in 187ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 455ms
+ GET /_next/static/chunks/main-app.js?v=1779620139849 404 in 458ms
+ GET /_next/static/chunks/app/student/page.js 404 in 462ms
+ GET /_next/static/chunks/app/student/layout.js 404 in 299ms
+ ○ Compiling / ...
+ ✓ Compiled / in 957ms (956 modules)
+ GET / 307 in 1381ms
+ GET /student 200 in 197ms
+ GET /_next/static/css/app/layout.css?v=1779620155660 404 in 158ms
+ GET /_next/static/chunks/main-app.js?v=1779620155660 404 in 234ms
+ GET /_next/static/chunks/app/student/page.js 404 in 225ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 227ms
+ GET /_next/static/chunks/app/student/layout.js 404 in 164ms

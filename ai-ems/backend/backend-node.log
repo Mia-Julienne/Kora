@@ -1,0 +1,25 @@
+Connected to MongoDB Atlas
+Kora backend running on port 5000
+Grading attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Canr99VM6tCdqC1winX9W"}
+Grading attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Canr9Kvf8HNw8XZD3PJXM"}
+Grading attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Canr9gsV5164W5Nj1bQA5"}
+AI grading failed for question 69fc4524d5662e897eddcf51: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Canr9gsV5164W5Nj1bQA5"}
+AI grading complete for submission 69fc4526d5662e897eddcf7d
+[Socket] Connected: g3PrDCxtGjFudD5_AAAC
+[Socket] Connected: 0C9yKlK3oNugeUyOAAAD
+[Socket] Teacher monitoring exam:socket-smoke-1778140491552
+[Socket] Student joined exam:socket-smoke-1778140491552 sub:sub-1778140491552
+[Socket] Failed to save cheat event: Cast to ObjectId failed for value "sub-1778140491552" (type string) at path "_id" for model "Submission"
+[Socket] Force freeze log error: Cast to ObjectId failed for value "sub-1778140491552" (type string) at path "_id" for model "Submission"
+[Socket] Teacher force-froze submission:sub-1778140491552
+[Socket] Disconnected: g3PrDCxtGjFudD5_AAAC
+[Socket] Disconnected: 0C9yKlK3oNugeUyOAAAD
+[Socket] Connected: uvQbe6mff2F1IIMUAAAG
+[Socket] Connected: dxwH8kTRHkMO7Ca_AAAH
+[Socket] Student joined exam:socket-smoke-1778140799024 sub:sub-1778140799024
+[Socket] Teacher monitoring exam:socket-smoke-1778140799024
+[Socket] Failed to save cheat event: Cast to ObjectId failed for value "sub-1778140799024" (type string) at path "_id" for model "Submission"
+[Socket] Force freeze log error: Cast to ObjectId failed for value "sub-1778140799024" (type string) at path "_id" for model "Submission"
+[Socket] Teacher force-froze submission:sub-1778140799024
+[Socket] Disconnected: dxwH8kTRHkMO7Ca_AAAH
+[Socket] Disconnected: uvQbe6mff2F1IIMUAAAG
